@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* TOP BAR */
+.top1_line {
+  background-color: #006D6F;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 30px;
+  font-size: 14px;
+}
+
+.poto img {
+  width: 22px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* HEADER */
+.top2_line {
+  background: rgb(230, 255, 255);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+/* LEFT LOGO */
+.left-logo {
+  display: flex;
+  align-items: center;
+}
+
+.left-logo img {
+  width: 60px;
+  margin-right: 10px;
+}
+
+.NIT .nit {
+  color: red;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.NIT .classes {
+  color: #0A2540;
+  font-size: 16px;
+}
+
+/* CENTER AREA */
+.center-area {
+  text-align: center;
+}
+
+.center-area h1 {
+  font-size: 42px;
+  color: #0A2540;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* NAVBAR */
+.nav {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #0A2540;
+  font-size: 18px;
+  font-weight: 500;
+  padding-bottom: 3px;
+}
+
+.nav a:hover {
+  color: #006D6F;
+  border-bottom: 2px solid #006D6F;
+}
+
+/* RIGHT LOGO */
+.nielit img {
+  width: 150px;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  background: #F0FFFF;
+}
+
+.hero-text h2 {
+  font-size: 36px;
+  color: #0A2540;
+}
+
+.hero-text p {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.hero-text button {
+  padding: 10px 20px;
+  background: #006D6F;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.hero-img img {
+  width: 350px;
+  border: none;
+  outline: none;
+}
+
+/* COURSES SECTION */
+.courses {
+  text-align: center;
+  padding: 40px;
+}
+
+.courses h2 {
+  color: #0A2540;
+  margin-bottom: 25px;
+}
+
+/* Course cards flex layout */
+.course-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px; /* spacing between cards */
+}
+
+.course-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 220px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.course-card h3 {
+  font-size: 16px;
+  color: #006D6F;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+}
+
+/* FEATURES SECTION */
+.features {
+  display: flex;
+  justify-content: space-around;
+  background: #E6FFFF;
+  padding: 30px;
+  font-weight: 600;
+  flex-wrap: wrap;
+}
+
+/* FOOTER */
+.footer {
+  background: #006D6F;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

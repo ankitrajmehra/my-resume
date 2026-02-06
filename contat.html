@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nisha Institute of Technology - Contact Us</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', Arial, sans-serif;
+    }
+
+    /* TOP BAR */
+    .top1_line {
+      background-color: #006D6F;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 30px;
+      font-size: 14px;
+    }
+
+    .poto img {
+      width: 22px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+
+    /* HEADER */
+    .top2_line {
+      background: rgb(230, 255, 255);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+    }
+
+    /* LEFT LOGO */
+    .left-logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .left-logo img {
+      width: 60px;
+      margin-right: 10px;
+    }
+
+    .NIT .nit {
+      color: red;
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .NIT .classes {
+      color: #0A2540;
+      font-size: 16px;
+    }
+
+    /* CENTER AREA */
+    .center-area {
+      text-align: center;
+    }
+
+    .center-area h1 {
+      font-size: 42px;
+      color: #0A2540;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    /* NAVBAR */
+    .nav {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: #0A2540;
+      font-size: 18px;
+      font-weight: 500;
+      padding-bottom: 3px;
+    }
+
+    .nav a:hover {
+      color: #006D6F;
+      border-bottom: 2px solid #006D6F;
+    }
+
+    /* RIGHT LOGO */
+    .nielit img {
+      width: 150px;
+    }
+
+    /* ===== CONTACT SECTION ===== */
+    .contact {
+      text-align: center;
+      padding: 50px 20px;
+      background: #F0FFFF;
+    }
+
+    .contact h2 {
+      color: #0A2540;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .contact p {
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .contact-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .contact-form {
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 400px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    .contact-form button {
+      padding: 12px;
+      background: #006D6F;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background: #004d4f;
+    }
+
+    .contact-info {
+      max-width: 350px;
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    .contact-info h3 {
+      margin-bottom: 15px;
+      color: #0A2540;
+    }
+
+    .contact-info p {
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: #006D6F;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP INFO BAR -->
+  <div class="top1_line">
+    <p>📞 7859076181 | 📩 ankitkumarbkm2021@gmail.com | 📍 Bikram, Patna, Bihar 801104</p>
+    <div class="poto">
+      <img src="photo/facebook.png" alt="facebook">
+      <img src="photo/instagram.png" alt="instagram">
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="top2_line">
+    <div class="left-logo">
+      <img src="photo/website.png" alt="logo">
+      <div class="NIT">
+        <span class="nit">NIT</span><br>
+        <span class="classes">Classes</span>
+      </div>
+    </div>
+
+    <div class="center-area">
+      <h1>Nisha Institute of Technology</h1>
+      <!-- NAVBAR -->
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="course.html">Courses</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contat.html">Contact</a>
+      </nav>
+    </div>
+
+    <div class="nielit">
+      <img src="photo/images-removebg-preview.png" alt="nielit">
+    </div>
+  </header>
+
+  <!-- ===== CONTACT FORM SECTION ===== -->
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>Feel free to reach out to us for any queries or enrollment details.</p>
+
+    <div class="contact-container">
+      <!-- FORM -->
+      <form class="contact-form" action="#" method="post">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="tel" name="phone" placeholder="Your Phone" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <!-- ADDRESS -->
+      <div class="contact-info">
+        <h3>Our Address</h3>
+        <p>🏢 Nisha Institute of Technology</p>
+        <p>📍 Bikram, Patna, Bihar 801104</p>
+        <p>📞 Phone: 7859076181</p>
+        <p>📩 Email: ankitkumarbkm2021@gmail.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2026 Nisha Institute of Technology | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
